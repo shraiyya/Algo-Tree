@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [Algo-Phantoms/Algo-Tree](https://github.com/Algo-Phantoms/Algo-Tree). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 # Algo-Tree 🌲
 <img src="https://i.ibb.co/SsnRRrH/algotree.png" alt="algotree.png" width="1080" />
 
